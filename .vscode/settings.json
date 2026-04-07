@@ -1,0 +1,16 @@
+{
+  // Tab size
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+ 
+  // New line at end of file
+  "files.insertFinalNewline": true,
+ 
+  // Java-specific
+  "editor.formatOnSave": true,
+ 
+  // Remove unused imports
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+}

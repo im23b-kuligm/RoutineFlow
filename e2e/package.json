@@ -1,0 +1,24 @@
+{
+  "name": "routineflow",
+  "version": "11.11.0",
+  "description": "Application for managing routines, tasks and other ToDos.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "e2e": "testcafe chrome e2e --client-logs --reporter spec --screenshots-on-fails --screenshots ./e2e/screenshots"
+
+  },
+  "devDependencies": {
+    "testcafe": "^3.7.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/im23b-kuligm/RoutineFlow.git"
+  },
+  "author": "Mikolaj Kulig",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/im23b-kuligm/RoutineFlow/issues"
+  },
+  "homepage": "https://github.com/im23b-kuligm/RoutineFlow#readme"
+}
