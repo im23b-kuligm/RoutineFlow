@@ -1,1 +1,6 @@
 package-lock.json
+Backend/__pycache__/
+Frontend/node_modules/
+node_modules/
+Backend/.env
+Backend/routineflow.db
