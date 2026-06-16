@@ -34,8 +34,15 @@ export default function Dashboard() {
   };
 
   const getUpcomingItems = () => {
-    const now = new Date();
-    const upcoming = [];
+    type UpcomingItem = {
+      type: 'todo' | 'routine';
+      title: string;
+      id: string;
+      dueDate?: string;
+      priority?: string;
+      time?: string;
+    };
+    const upcoming: UpcomingItem[] = [];
 
     // Add incomplete todos
     todos
